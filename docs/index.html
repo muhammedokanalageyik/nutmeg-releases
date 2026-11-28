@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutmeg — a squirrel that tells you why your Mac is slow</title>
+<meta name="description" content="Nutmeg lives in your menu bar, watches memory, swap and disk, tells you in one sentence what's slowing your Mac down, and cleans up safely.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="kap">
+  <header class="ust">
+    <a class="marka" href="#"><img src="img/rahat.png" alt="">Nutmeg</a>
+    <nav>
+      <a href="#what">What it does</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="indir" href="https://github.com/muhammedokanalageyik/nutmeg-releases/releases/latest">Download</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="giris">
+      <div class="sahne" id="sahne" aria-live="polite">
+        <div class="sincap" aria-hidden="true">
+          <img src="img/terliyor.png" alt="" data-ruh="terliyor">
+          <img src="img/temizlik.png" alt="" data-ruh="temizlik" style="opacity:0">
+          <img src="img/rahat.png" alt="" data-ruh="rahat" style="opacity:0">
+          <img src="img/uykulu.png" alt="" data-ruh="uykulu" style="opacity:0">
+        </div>
+        <div class="balon">
+          <p class="soz" id="soz">Memory is tight.</p>
+          <p class="ayrinti" id="ayrinti">The biggest is Visual Studio Code, 4.0 GB.</p>
+          <div class="olcer">
+            <div>
+              <div class="ad"><span>Memory</span><span id="bellek-deger">88%</span></div>
+              <div class="findiklar" id="bellek"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div>
+              <div class="ad"><span>Disk</span><span id="disk-deger">50.7 GB free</span></div>
+              <div class="findiklar" id="disk"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h1 class="baslik">Your Mac is slow. <em>Nutmeg</em> tells you why.</h1>
+      <p class="alt-baslik">A small squirrel in your menu bar watches memory, swap and disk. When something goes wrong it says so in one sentence and offers the one thing that fixes it.</p>
+      <div class="eylemler">
+        <a class="dugme" href="https://github.com/muhammedokanalageyik/nutmeg-releases/releases/latest">Download for Mac · free</a>
+        <span class="brew"><span id="brew-komut">brew install --cask muhammedokanalageyik/tap/nutmeg</span><button type="button" id="kopyala">Copy</button></span>
+      </div>
+      <p class="not">macOS 14 Sonoma or later · Apple silicon and Intel · signed and notarized by Apple</p>
+    </div>
+
+    <section id="what">
+      <p class="etiket">What it does</p>
+      <h2>Three questions, answered.</h2>
+      <p class="giris-metni">Open the window and Nutmeg starts from the question you actually have. Everything it removes goes to the Trash first, and it never touches system files.</p>
+      <div class="sorular">
+        <div class="soru">
+          <h3>Why is it slow?</h3>
+          <p>Which app is holding the memory, which one is eating the CPU, and whether a restart would help.</p>
+          <ul>
+            <li>Memory and CPU by app, quit in one click <span class="rozet ucretsiz">Free</span></li>
+            <li>Heat and battery health <span class="rozet ucretsiz">Free</span></li>
+            <li>7-day memory history and leak warnings <span class="rozet pro">Pro</span></li>
+            <li>Background items and updaters <span class="rozet pro">Pro</span></li>
+          </ul>
+        </div>
+        <div class="soru">
+          <h3>Where did my space go?</h3>
+          <p>A map of your home folder that says what each big folder actually is, and what's safe to clear.</p>
+          <ul>
+            <li>Safe cache cleanup <span class="rozet ucretsiz">Free</span></li>
+            <li>Disk map with folder explanations <span class="rozet ucretsiz">Free</span></li>
+            <li>Large and forgotten files, duplicates <span class="rozet pro">Pro</span></li>
+            <li>Uninstaller that finds leftovers <span class="rozet pro">Pro</span></li>
+            <li>Developer caches: Xcode, Gradle, AI models… <span class="rozet pro">Pro</span></li>
+          </ul>
+        </div>
+        <div class="soru">
+          <h3>On its own</h3>
+          <p>Set it once and let the squirrel keep things tidy while you work.</p>
+          <ul>
+            <li>Warnings before the disk fills up <span class="rozet ucretsiz">Free</span></li>
+            <li>Clean up when disk runs low, or weekly <span class="rozet pro">Pro</span></li>
+            <li>Alert when an app passes its memory limit <span class="rozet pro">Pro</span></li>
+            <li>Focus mode: quit distracting apps at once <span class="rozet pro">Pro</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="etiket">The window</p>
+      <h2>No dashboards. Just the answer.</h2>
+      <p class="giris-metni">The squirrel says the one thing that matters right now. The details sit underneath for when you want them.</p>
+      <div class="pencere"><img src="img/window.png" alt="Nutmeg window: the squirrel says memory is tight, with apps listed by memory and CPU use" loading="lazy"></div>
+    </section>
+
+    <section>
+      <div class="guven">
+        <div>
+          <h3>Nothing leaves your Mac</h3>
+          <p>No account, no analytics, no tracking. The only network call is checking your Pro license once a week.</p>
+        </div>
+        <div>
+          <h3>Careful by default</h3>
+          <p>Only caches that rebuild themselves are cleaned automatically. Everything else is a suggestion you approve, and it goes to the Trash.</p>
+        </div>
+        <div>
+          <h3>Light on resources</h3>
+          <p>A native Swift app using about 15 MB of memory. It checks in every minute and reacts instantly when macOS reports memory pressure.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <p class="etiket">Pricing</p>
+      <h2>Free to keep. Pro when you want more.</h2>
+      <p class="giris-metni">Every download includes 14 days of Pro, no sign-up and no card. After that, the free version keeps working as it is.</p>
+      <div class="donem" role="group" aria-label="Billing period">
+        <button type="button" aria-pressed="true" data-donem="yillik">Yearly <span class="tasarruf">save 67%</span></button>
+        <button type="button" aria-pressed="false" data-donem="aylik">Monthly</button>
+      </div>
+      <div class="planlar">
+        <div class="plan ucretsiz">
+          <h3>Free</h3>
+          <div class="fiyat">$0</div>
+          <p class="fiyat-not">Forever.</p>
+          <ul>
+            <li>Menu bar squirrel and warnings</li>
+            <li>Memory and CPU by app, quit in one click</li>
+            <li>Safe cache cleanup</li>
+            <li>Disk map</li>
+            <li>Heat and battery health</li>
+          </ul>
+          <a class="dugme ikincil" href="https://github.com/muhammedokanalageyik/nutmeg-releases/releases/latest">Download</a>
+        </div>
+        <div class="plan pro">
+          <h3>Nutmeg Pro</h3>
+          <div class="fiyat" id="pro-fiyat">$12<small> / year</small></div>
+          <p class="fiyat-not" id="pro-not">That's $1 a month. Up to 3 Macs.</p>
+          <ul>
+            <li>Everything in Free</li>
+            <li>Large files, duplicates, full uninstaller</li>
+            <li>Memory history and leak warnings</li>
+            <li>Background items</li>
+            <li>Automatic cleanup and focus mode</li>
+            <li>Developer caches (Xcode, Gradle, AI models…)</li>
+          </ul>
+          <!-- Dodo ödeme bağlantıları hazır olunca data-yillik / data-aylik doldurulur -->
+          <a class="dugme" id="pro-al" href="#pricing" data-yillik="#pricing" data-aylik="#pricing">Get Pro</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <p class="etiket">Questions</p>
+      <h2>Good to know</h2>
+      <div class="sss">
+        <details>
+          <summary>Is it safe to let it clean things?</summary>
+          <p>Nutmeg only cleans automatically what rebuilds itself, like app caches. Bigger things such as simulators, old downloads or AI models are suggestions you confirm. Removed files go to the Trash, so you can put them back. System files and anything under /System are never touched.</p>
+        </details>
+        <details>
+          <summary>What happens when the trial or my subscription ends?</summary>
+          <p>Nutmeg drops back to the free version. Nothing is deleted and your settings stay. Pro screens show a lock until you add a license.</p>
+        </details>
+        <details>
+          <summary>How do I activate Pro?</summary>
+          <p>After you buy, your license key arrives by email. Open Nutmeg, go to Settings and paste it in. One license works on up to 3 Macs; you can release a Mac from Settings to move it.</p>
+        </details>
+        <details>
+          <summary>Can I cancel anytime?</summary>
+          <p>Yes. Cancel from the link in your receipt email and Pro stays on until the end of the period you paid for. See the <a href="refund.html">refund policy</a> for refunds.</p>
+        </details>
+        <details>
+          <summary>Does it work with Claude Code or other AI tools?</summary>
+          <p>Yes. Nutmeg includes a command-line tool and an MCP server, so you can ask an AI assistant "why is my Mac slow?" and it can answer using Nutmeg.</p>
+        </details>
+        <details>
+          <summary>Who makes Nutmeg?</summary>
+          <p>Nutmeg is made by Moksoft, a small software studio in Türkiye. Payments are handled by our reseller, Dodo Payments, who also takes care of sales tax and VAT.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="kap">
+    <span>© 2026 Moksoft Yazılım Eğitim Danışmanlık ve Teknoloji Hizmetleri Ltd. Şti.</span>
+    <nav>
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="refund.html">Refunds</a>
+      <a href="mailto:info@moksoft.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+// Sincap uygulamada gerçekten söylediği cümleler arasında döner.
+const durumlar = [
+  { ruh: "terliyor", soz: "Memory is tight.", ayrinti: "The biggest is Visual Studio Code, 4.0 GB.", bellek: [.88, "88%", "#e8b04b"], disk: [.6, "50.7 GB free", "#93c27a"] },
+  { ruh: "temizlik", soz: "Your disk is filling up.", ayrinti: "12.4 GB left. I can sweep up caches.", bellek: [.55, "55%", "#93c27a"], disk: [.92, "12.4 GB free", "#e8b04b"] },
+  { ruh: "uykulu", soz: "I've been up for 9 days.", ayrinti: "Restart when it suits you; memory and swap start fresh.", bellek: [.7, "70%", "#93c27a"], disk: [.55, "61.0 GB free", "#93c27a"] },
+  { ruh: "rahat", soz: "All good here.", ayrinti: "58.3 GB free on disk, memory is relaxed.", bellek: [.42, "42%", "#93c27a"], disk: [.5, "58.3 GB free", "#93c27a"] },
+];
+const $ = id => document.getElementById(id);
+function doldur(kutu, oran, renk) {
+  const dolu = Math.ceil(oran * 8);
+  [...$(kutu).children].forEach((n, i) => n.style.background = i < dolu ? renk : "");
+}
+function goster(d) {
+  document.querySelectorAll(".sincap img").forEach(i => i.style.opacity = i.dataset.ruh === d.ruh ? 1 : 0);
+  $("soz").textContent = d.soz; $("ayrinti").textContent = d.ayrinti;
+  $("bellek-deger").textContent = d.bellek[1]; $("disk-deger").textContent = d.disk[1];
+  doldur("bellek", d.bellek[0], d.bellek[2]); doldur("disk", d.disk[0], d.disk[2]);
+  const b = document.querySelector(".balon"); b.classList.remove("degis"); void b.offsetWidth; b.classList.add("degis");
+}
+let sira = 0, dur = false;
+goster(durumlar[0]);
+const sahne = $("sahne");
+sahne.addEventListener("mouseenter", () => dur = true);
+sahne.addEventListener("mouseleave", () => dur = false);
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  setInterval(() => { if (!dur && !document.hidden) goster(durumlar[sira = (sira + 1) % durumlar.length]); }, 4800);
+}
+
+$("kopyala").addEventListener("click", e => {
+  navigator.clipboard.writeText($("brew-komut").textContent).then(() => {
+    e.target.textContent = "Copied"; setTimeout(() => e.target.textContent = "Copy", 1600);
+  });
+});
+
+const al = $("pro-al");
+document.querySelectorAll(".donem button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".donem button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  const yillik = b.dataset.donem === "yillik";
+  $("pro-fiyat").innerHTML = yillik ? "$12<small> / year</small>" : "$3<small> / month</small>";
+  $("pro-not").textContent = yillik ? "That's $1 a month. Up to 3 Macs." : "Cancel anytime. Up to 3 Macs.";
+  al.href = yillik ? al.dataset.yillik : al.dataset.aylik;
+}));
+</script>
+</body>
+</html>
